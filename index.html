@@ -53,7 +53,7 @@
 
 <section>
   <h2>Ce que nous travaillons</h2>
-  <p class="lead">Trois formes se ressemblent et ne veulent pas dire la même chose. Lisez la règle, puis faites les quatre activités. Chaque réponse a un indice et une explication : lisez-les même quand c'est juste.</p>
+  <p class="lead">Trois formes se ressemblent et ne veulent pas dire la même chose. Lisez la règle, regardez la vidéo, puis faites les cinq activités. Chaque réponse a un indice et une explication : lisez-les même quand c'est juste.</p>
   <div class="rule">
     <p><b>1. used to + infinitif</b> : une habitude dans le passé, qui n'est plus vraie aujourd'hui.<br>
     <span class="en">A past habit that is no longer true: “I used to work in Paris.”</span></p>
@@ -63,6 +63,18 @@
     <span class="en">To become accustomed: “I’m getting used to the new software.”</span></p>
     <p><b>Attention au piège :</b> « be used to + infinitif » existe aussi, mais c'est un passif : « This tool is used to calculate the margins » = cet outil sert à calculer les marges. Ce n'est ni une habitude ni une accoutumance.<br>
     <span class="en">“be used to + base verb” is a passive: the tool is used to calculate.</span></p>
+  </div>
+</section>
+
+
+<section>
+  <h2>La vidéo à regarder</h2>
+  <p class="lead">Six minutes de BBC Learning English sur « used to » et « would », avec un exemple de Finn enfant.</p>
+  <div class="rule">
+    <p><a href="https://www.youtube.com/watch?v=V2quIYo41Ig" target="_blank" rel="noopener">Used To &amp; Would · 6 Minute Grammar (BBC Learning English, 5 min 59)</a><br>
+    <span class="en">Watch it once for the situation, then again with the three questions below in mind.</span></p>
+    <p><b>Pendant l'écoute :</b> 1. Qu'est-ce que Finn faisait enfant ? 2. Quelle différence la vidéo fait-elle entre « used to » et « would » ? 3. Pourquoi « would » ne marche-t-il pas avec un état comme « have » ?<br>
+    <span class="en">While you listen: what did Finn do as a child, what difference does the video make between used to and would, and why does would not work with a state like have?</span></p>
   </div>
 </section>
 
@@ -100,8 +112,26 @@
   <div id="a3"></div>
 </section>
 
+
 <section>
-  <h2>Activité 4 · Votre contexte : Saria</h2>
+  <h2>Activité 4 · « would » : l'habitude dans un récit</h2>
+  <p class="lead">« would » sert à raconter une habitude passée, à l'intérieur d'une histoire. Il ne sert jamais pour un état.</p>
+  <div class="rule">
+    <p><b>La logique :</b> « would » est toujours à un pas de maintenant. Un pas dans le temps, c'est une habitude passée : « Every Monday I would call my team. » Un pas dans la réalité, c'est l'hypothèse : « If I had a bigger team, I would delegate more. »</p>
+    <p><b>Un état ne bouge pas :</b> on dit « I used to have a smaller team », jamais « I would have a smaller team ». Les verbes d'état (have, be, know) prennent « used to ».<br>
+    <span class="en">States take “used to”, not “would”: I used to have, I used to be, I used to know.</span></p>
+  </div>
+  <ol class="steps">
+    <li>Lisez la phrase et demandez-vous si c'est une action répétée ou un état.</li>
+    <li>Action répétée dans un récit : « would » ou « used to », les deux marchent.</li>
+    <li>État (avoir, être, savoir) : « used to » seulement.</li>
+    <li>Hypothèse (« if … ») : « would » dans la seconde partie de la phrase.</li>
+  </ol>
+  <div id="a4"></div>
+</section>
+
+<section>
+  <h2>Activité 5 · Votre contexte : Saria</h2>
   <p class="lead">Six phrases sur vos premières semaines chez Saria : trois sur ce que vous faisiez avant, trois sur ce à quoi vous vous habituez maintenant.</p>
   <ol class="steps">
     <li>Écrivez trois phrases avec « used to » sur votre poste précédent.</li>
@@ -139,6 +169,16 @@ const A3=[
  {id:'c4',p:'I’m getting used to work with the new ERP.',ans:['i am getting used to working with the new erp',"i'm getting used to working with the new erp"],hint:'Après « get used to », le verbe prend -ing.',hintEn:'After “get used to”, the verb takes -ing.',rule:'I’m getting used to working with the new ERP.'},
  {id:'c5',p:'The old system was used to calculating the margins.',ans:['the old system was used to calculate the margins'],hint:'Passif : « was used to » + infinitif, sans -ing.',hintEn:'Passive: “was used to” + base verb, no -ing.',rule:'The old system was used to calculate the margins.'}
 ];
+const A4=[
+ {id:'w1',p:'Every Monday I ___ (call) my team at nine.',en:'A repeated action inside a story.',ans:['would call','used to call'],hint:'Action répétée dans un récit : « would » et « used to » conviennent tous les deux.',hintEn:'Repeated action in a narrative: both would and used to work.',rule:'would call / used to call : les deux sont justes pour une action répétée.'},
+ {id:'w2',p:'I ___ (have) a much smaller team in my last job.',en:'A state, not an action.',ans:['used to have'],hint:'« have » est un état : « would » est impossible, seul « used to » marche.',hintEn:'“have” is a state: would is impossible, only used to.',rule:'used to have : un état prend « used to », jamais « would ».'},
+ {id:'w3',p:'If I had a bigger budget, I ___ (hire) two analysts.',en:'A hypothesis, not the past.',ans:['would hire'],hint:'« If » + passé, puis « would » + infinitif : c'est l'hypothèse, le deuxième sens de « would ».',hintEn:'If + past, then would + base verb: the hypothetical meaning.',rule:'would hire : hypothèse (un pas hors de la réalité).'},
+ {id:'w4',p:'When I worked in Paris, I ___ (take) the same train every morning.',en:'A repeated action.',ans:['would take','used to take'],hint:'Action répétée, racontée au passé : les deux formes passent.',hintEn:'Repeated past action: both forms pass.',rule:'would take / used to take.'},
+ {id:'w5',p:'We ___ (not / have) an ERP in my old company.',en:'A state, negative.',ans:["didn't use to have",'did not use to have'],hint:'État à la forme négative : « didn't use to » + infinitif, et pas de -d à « use ».',hintEn:'Negative state: didn’t use to + base verb, no -d on use.',rule:'didn’t use to have.'},
+ {id:'w6',p:'She ___ (be) a controller before her promotion.',en:'A state.',ans:['used to be'],hint:'« be » est un état : « would be » est impossible ici.',hintEn:'“be” is a state: would be is impossible here.',rule:'used to be.'},
+ {id:'w7',p:'In those years, my manager ___ (send) a report every Friday.',en:'A repeated action inside a story.',ans:['would send','used to send'],hint:'« In those years » ouvre le récit : action répétée, les deux formes conviennent.',hintEn:'“In those years” opens the narrative: both forms fit.',rule:'would send / used to send.'},
+ {id:'w8',p:'I ___ (not / know) the German team back then.',en:'A state, negative.',ans:["didn't use to know",'did not use to know'],hint:'« know » est un état : « used to » seulement, à la négative « didn't use to ».',hintEn:'“know” is a state: used to only, negative “didn’t use to”.',rule:'didn’t use to know.'}
+];
 const norm=s=>(s||'').toLowerCase().replace(/[’‘]/g,"'").replace(/[.,!?;:]+$/,'').replace(/\s+/g,' ').trim();
 const KEY='fb_sarah_usedto_v1';
 let store={};
@@ -164,7 +204,7 @@ function render(list,mount,showRule){
 function wire(){
   document.addEventListener('click',e=>{
     const c=e.target.closest('[data-check]'),s=e.target.closest('[data-show]');
-    const all=[...A1,...A2,...A3];
+    const all=[...A1,...A2,...A3,...A4];
     if(c){const it=all.find(x=>x.id===c.dataset.check);const v=norm(document.getElementById('in-'+it.id).value);
       const fb=document.getElementById('fb-'+it.id);
       if(!v){fb.className='fb';fb.textContent='';return;}
@@ -179,7 +219,7 @@ function wire(){
     }
   });
 }
-render(A1,'a1',true);render(A2,'a2',true);render(A3,'a3',true);wire();
+render(A1,'a1',true);render(A2,'a2',true);render(A3,'a3',true);render(A4,'a4',true);wire();
 const free=document.getElementById('free');
 if(store.__free)free.value=store.__free;
 free.addEventListener('input',()=>{store.__free=free.value;save();});
